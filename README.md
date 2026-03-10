@@ -1,6 +1,6 @@
 # Predictor for Deep Generative Design of RNA Elements for Translational Control
 
-This repository contains code and pre-trained models for predicting the function of RNA regulatory elements involved in translational control in mammalian cells. The predictor is implemented using a transformer-based neural network architecture and leverages embeddings from a foundation model (LLM). In addition to the primary model, this repository includes implementations of several comparable machine learning approaches and alternative foundation models. The repository also provides code for fine-tuning an LLM on the RNA sequence-to-function prediction task.
+This repository contains code and pre-trained models for predicting the function of RNA regulatory elements involved in translational control in mammalian cells. The predictor is implemented using a transformer-based neural network architecture and leverages embeddings from a foundation model. In addition to the primary model, this repository includes implementations of several comparable machine learning approaches and alternative foundation models. The repository also provides code for fine-tuning a foundation model on the RNA sequence-to-function prediction task.
 
 ## Repository Structure
 
