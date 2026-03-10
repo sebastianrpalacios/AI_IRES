@@ -31,6 +31,11 @@ Required:
 
 - PyTorch v2.5.1
 - RNA-FM 0.2.2 (https://github.com/ml4bio/RNA-FM)
+- Numpy: 2.0.2
+- Pandas: 2.2.2
+- Scipy: 1.16.3
+- Tqdm: 4.67.3
+- Scikit-learn: 1.6.1
 
 Optional (for comparison with other models):
 
