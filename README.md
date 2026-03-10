@@ -42,9 +42,9 @@ Optional (for comparison with other models):
 
 ### Train the predictor
 
-Use the training scripts in the `training/` directory to train a predictor on your dataset.
+Use the training scripts in the `training/` directory to train the models on your dataset.
 
-Example command for a transformer with RNA-FM embeddings:
+Example command  for training the transformer with RNA-FM embeddings (Huber loss):
 
 ```bash
 python training/train_transformer_predictor_huber.py \
