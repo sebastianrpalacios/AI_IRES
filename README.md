@@ -29,8 +29,8 @@ cd AI_IRES
 
 Required:
 
-- PyTorch v2.5.1
 - RNA-FM 0.2.2 (https://github.com/ml4bio/RNA-FM)
+- PyTorch v2.5.1
 - Numpy: 2.0.2
 - Pandas: 2.2.2
 - Scipy: 1.16.3
@@ -104,7 +104,9 @@ Pre-trained models can be downloaded from the following links.
 
 | Model | Description | Link |
 |------|-------------|------|
-| Transformer Predictor (RNA-FM embeddings) | Trained on the IRES dataset provided in this repository. | [Download](https://drive.google.com/drive/folders/1IwX1G8553UrpIjmJ0RfRyZKt2yJd3OR2?usp=sharing) |
+| Transformer Predictor (RNA-FM embeddings) | Trained on the IRES dataset provided in this repository. | [Download](https://drive.google.com/drive/folders/1xpT73JIBS0ho1zgAXWLBsEhP4QVuN7zm?usp=sharing) |
+
+
 
 After downloading, provide the path to the checkpoint using the `--checkpoint` argument when running inference.
 
